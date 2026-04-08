@@ -1,0 +1,1 @@
+#count function count the occurance of substring
