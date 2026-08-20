@@ -43,6 +43,7 @@ print(list5)
 list6=[1,5,3,7,8]
 list6.pop(4)
 print(list6)
+print(list6[0:3])
 
 
 
